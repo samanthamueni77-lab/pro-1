@@ -1,0 +1,17 @@
+html{
+    border-bottom: 3px solid black  ;
+}
+*{
+    font-family: 'Lucida Sans';
+    color: salmon;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    background-color: khaki;
+    border: dotted cornflowerblue;
+}
+.achive{
+    display: inherit;
+justify-content: space-around;
+}
